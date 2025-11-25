@@ -1,4 +1,44 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Screen Recorder App with Firebase
+
+A complete React Native Android app for screen recording with microphone audio and Firebase Storage upload.
+
+## Features
+
+- 🎥 Screen recording with microphone audio
+- 🔐 User consent flow (MediaProjection dialog)
+- 🔔 Foreground service with visible notification
+- ☁️ Upload recordings to Firebase Storage
+- 📊 Real-time upload progress tracking
+- 🎨 Clean, intuitive UI
+
+## Quick Start
+
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+2. **Add Firebase config**:
+   - Download `google-services.json` from Firebase Console
+   - Place it in: `android/app/google-services.json`
+
+3. **Run the app**:
+   ```bash
+   npm start
+   # In another terminal:
+   npm run android
+   ```
+
+4. **Use the app**:
+   - Give consent → Start recording → Stop → Upload to Firebase
+
+## Full Setup Guide
+
+See [SETUP.md](./SETUP.md) for complete instructions including:
+- Firebase project setup
+- Storage configuration
+- Troubleshooting
+- Security best practices
 
 # Getting Started
 

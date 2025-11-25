@@ -1,4 +1,4 @@
-package com.movsvc
+package com.ptu.mobsvc
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

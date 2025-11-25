@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(dir:*)",
+      "Bash(nul)",
+      "Bash(gradlew clean:*)",
+      "Bash(./gradlew clean:*)",
+      "Bash(cat:*)",
+      "Bash(npm run android:*)",
+      "Bash(./gradlew installDebug:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(npx react-native start:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(adb shell:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill -9)",
+      "Bash(cmd.exe //c \"taskkill //F //PID 10448\")",
+      "Bash(curl:*)",
+      "Bash(adb reverse:*)",
+      "Bash(adb devices:*)",
+      "Bash(adb logcat:*)",
+      "Bash(adb -s emulator-5556 shell:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
